@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mapa Interactivo - Escolaridad en México</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="map"></div>
+  <main class="dashboard" aria-label="Explorador de escolaridad en México">
+    <section class="control-card" aria-labelledby="page-title">
+      <p class="eyebrow">MÉXICO · EDUCACIÓN</p>
+      <h1 id="page-title">Escolaridad promedio</h1>
+      <p class="subtitle">Grado promedio de escolaridad de la población de 15 años y más</p>
+      <label for="year-select">Año de referencia</label>
+      <select id="year-select" aria-label="Selecciona el año de referencia">
+        <option value="2010">2010</option>
+        <option value="2015">2015</option>
+        <option value="2020" selected>2020</option>
+        <option value="2025">2025</option>
+      </select>
+      <label class="layer-toggle" for="hospital-toggle">
+        <input id="hospital-toggle" type="checkbox" checked />
+        <span class="hospital-symbol" aria-hidden="true"></span>
+        <span>Mostrar hospitales agrupados</span>
+      </label>
+    </section>
+
+    <aside class="detail-card" aria-labelledby="detail-title" aria-live="polite">
+      <div class="detail-heading">
+        <span class="detail-marker" aria-hidden="true"></span>
+        <div>
+          <p class="eyebrow">DETALLE DEL ESTADO</p>
+          <h2 id="detail-title">Explora el mapa</h2>
+        </div>
+      </div>
+      <p id="detail-hint" class="detail-hint">Haz clic en un estado para consultar su dato.</p>
+      <div id="detail-value" class="detail-value" hidden></div>
+      <p id="detail-caption" class="detail-caption" hidden></p>
+    </aside>
+
+    <section class="legend-card" aria-label="Leyenda del mapa">
+      <h2>Grado promedio <span>(años)</span></h2>
+      <div class="legend-scale">
+        <div class="legend-item"><span class="swatch swatch-1"></span><span>Menos de 8</span></div>
+        <div class="legend-item"><span class="swatch swatch-2"></span><span>8 a 8.9</span></div>
+        <div class="legend-item"><span class="swatch swatch-3"></span><span>9 a 9.9</span></div>
+        <div class="legend-item"><span class="swatch swatch-4"></span><span>10 a 10.9</span></div>
+        <div class="legend-item"><span class="swatch swatch-5"></span><span>11 o más</span></div>
+        <div class="legend-item"><span class="hospital-legend-symbol"></span><span>Hospitales agrupados</span></div>
+      </div>
+      <p class="legend-note">Selecciona un estado para ver más información.</p>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "type": "FeatureCollection",
+  "name": "hospitales_mexico",
+  "features": [
+    {"type": "Feature", "properties": {"nombre": "Hospital General de México Dr. Eduardo Liceaga", "ciudad": "Ciudad de México", "estado": "CDMX"}, "geometry": {"type": "Point", "coordinates": [-99.1523, 19.4119]}},
+    {"type": "Feature", "properties": {"nombre": "Instituto Nacional de Ciencias Médicas y Nutrición Salvador Zubirán", "ciudad": "Ciudad de México", "estado": "CDMX"}, "geometry": {"type": "Point", "coordinates": [-99.1655, 19.2919]}},
+    {"type": "Feature", "properties": {"nombre": "Centro Médico Nacional Siglo XXI (IMSS)", "ciudad": "Ciudad de México", "estado": "CDMX"}, "geometry": {"type": "Point", "coordinates": [-99.1553, 19.4066]}},
+    {"type": "Feature", "properties": {"nombre": "Instituto Nacional de Cardiología Ignacio Chávez", "ciudad": "Ciudad de México", "estado": "CDMX"}, "geometry": {"type": "Point", "coordinates": [-99.1560, 19.2913]}},
+    {"type": "Feature", "properties": {"nombre": "Hospital Civil de Guadalajara Fray Antonio Alcalde", "ciudad": "Guadalajara", "estado": "Jalisco"}, "geometry": {"type": "Point", "coordinates": [-103.3380, 20.6970]}},
+    {"type": "Feature", "properties": {"nombre": "Hospital Universitario Dr. José Eleuterio González", "ciudad": "Monterrey", "estado": "Nuevo León"}, "geometry": {"type": "Point", "coordinates": [-100.3478, 25.6905]}},
+    {"type": "Feature", "properties": {"nombre": "Hospital General Agustín O'Horán", "ciudad": "Mérida", "estado": "Yucatán"}, "geometry": {"type": "Point", "coordinates": [-89.6279, 20.9567]}},
+    {"type": "Feature", "properties": {"nombre": "Hospital General de Tijuana", "ciudad": "Tijuana", "estado": "Baja California"}, "geometry": {"type": "Point", "coordinates": [-117.0050, 32.5115]}},
+    {"type": "Feature", "properties": {"nombre": "Hospital Central Dr. Ignacio Morones Prieto", "ciudad": "San Luis Potosí", "estado": "San Luis Potosí"}, "geometry": {"type": "Point", "coordinates": [-100.9879, 22.1507]}}
+  ]
+}
